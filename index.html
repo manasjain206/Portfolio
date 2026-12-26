@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manas Jain — Software Engineer</title>
+<meta name="description" content="Senior Software Engineer at Meril Life Sciences. I build and run internal platforms for medical-device logistics: Django, PostgreSQL, Podman, CI/CD, and the production operations behind them.">
+<meta name="author" content="Manas Jain">
+<meta property="og:title" content="Manas Jain — Software Engineer">
+<meta property="og:description" content="Full-stack engineer and platform owner. Django, PostgreSQL, containers, CI/CD and the production operations behind them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manasjain206.github.io/Portfolio/">
+<link rel="canonical" href="https://manasjain206.github.io/Portfolio/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="mark" href="#top">
+      <span class="mark__name" data-bind="meta.name">Manas Jain</span>
+      <span class="mark__rule" aria-hidden="true"></span>
+      <span class="mark__role" data-bind="meta.role">Senior Software Engineer</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#load">Under load</a>
+      <a href="#tools">Tools</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── Hero ─────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="hero__statement" data-bind="hero.statement"></p>
+      <p class="hero__sub" data-bind="hero.sub"></p>
+      <dl class="ledger" id="heroLedger" aria-label="Summary figures"></dl>
+    </div>
+  </section>
+
+  <!-- ── Practice ─────────────────────────────────────────── -->
+  <section class="band" id="practice">
+    <div class="wrap">
+      <div class="row">
+        <h2 class="row__label" data-bind="about.heading">Practice</h2>
+        <div class="row__body prose" id="aboutProse"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Selected work ────────────────────────────────────── -->
+  <section class="band" id="work">
+    <div class="wrap">
+      <div class="row">
+        <h2 class="row__label">Selected work</h2>
+        <div class="row__body">
+          <div class="filters" id="workFilters" role="group" aria-label="Filter work"></div>
+          <div class="entries" id="workEntries"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Under load ───────────────────────────────────────── -->
+  <section class="band" id="load">
+    <div class="wrap">
+      <div class="row">
+        <h2 class="row__label" data-bind="incidents.heading">Under load</h2>
+        <div class="row__body">
+          <p class="lead" data-bind="incidents.intro"></p>
+          <div class="incidents" id="incidentList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Tools ────────────────────────────────────────────── -->
+  <section class="band" id="tools">
+    <div class="wrap">
+      <div class="row">
+        <h2 class="row__label" data-bind="skills.heading">Tools</h2>
+        <div class="row__body">
+          <dl class="tools" id="toolList"></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Experience ───────────────────────────────────────── -->
+  <section class="band" id="experience">
+    <div class="wrap">
+      <div class="row">
+        <h2 class="row__label">Experience</h2>
+        <div class="row__body" id="expList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ──────────────────────────────────────────── -->
+  <section class="band band--end" id="contact">
+    <div class="wrap">
+      <div class="row">
+        <h2 class="row__label" data-bind="closing.heading">Get in touch</h2>
+        <div class="row__body">
+          <p class="closing" data-bind="closing.line"></p>
+          <ul class="contact" id="contactList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span id="footName">Manas Jain</span>
+    <span id="footYear"></span>
+  </div>
+</footer>
+
+<script src="content/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
